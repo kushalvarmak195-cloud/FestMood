@@ -1,18 +1,18 @@
-#  FestMood — College Fest Feedback Sentiment Analyzer
+#  FestMood  College Fest Feedback Sentiment Analyzer
 
-> A CLI tool that instantly gauges attendee mood from event feedback using AI-powered Sentiment Analysis.
+> A CLI tool that instantly gauges attendee mood from event feedback using AI powered Sentiment Analysis.
 
 ---
 
 ##  Problem Statement
 
-After a university hackathon or cultural fest, student organizers collect hundreds of free-text feedback responses. Reading through each one manually to gauge the event's success is exhausting and time-consuming. **FestMood** solves this by automatically classifying each response as Positive, Negative, or Neutral — and generating an instant mood report, broken down by category (Food, Venue, Speakers, Performances, etc.).
+After a university hackathon or cultural fest, student organizers collect hundreds of free-text feedback responses. Reading through each one manually to gauge the event's success is exhausting and time-consuming. **FestMood** solves this by automatically classifying each response as Positive, Negative, or Neutral  and generating an instant mood report, broken down by category (Food, Venue, Speakers, Performances, etc.).
 
 ---
 
 ##  AI Technique Used
 
-This project uses **VADER (Valence Aware Dictionary and sEntiment Reasoner)** — a lexicon and rule-based sentiment analysis model developed for short, informal text. It is specifically effective for:
+This project uses **VADER (Valence Aware Dictionary and sEntiment Reasoner)** a rule-based sentiment analysis model developed for short, informal text. It is specifically effective for:
 - Social media posts
 - Short feedback forms
 - Colloquial language with slang and punctuation cues
